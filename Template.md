@@ -1,9 +1,9 @@
 # Meeting #.
 
 
-Date | Time | Platform | Note Taker
- --- | --- | --- | ---
-.2021 | : | ... | ...
+Date | Starting Time | Duration |Platform | Note Taker 
+ --- | --- | --- | --- | ---
+.2021 | : | ... | ... | ...
 
 
 ## Attendees
@@ -12,10 +12,10 @@ Date | Time | Platform | Note Taker
 ## Agenda
 1. 
 
-## Meeting Notes
+## Discussion
 
 ## Action Items
 
-| # | Description | Assignee | Deadline 
+| # | Description | Assignee(s) | Deadline 
 | --- | --- | --- | ---
 | 1 | ... | ... | ...
