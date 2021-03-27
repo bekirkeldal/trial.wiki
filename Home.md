@@ -7,6 +7,6 @@
 
 12345.
 
-| Column 1 || Column 2 || Column 3 |
-| --- || --- || --- |
-| content || more content || value |
+| Column 1 | Column 2 | Column 3 |
+| --- | --- | --- |
+| content | more content | value |
